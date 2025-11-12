@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Better YouTube</title>
+  <link rel="stylesheet" type="text/css" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Better YouTube</h1>
+    <div class="setting">
+      <label for="itemsPerRow">Items Per Row: <span id="itemsPerRowValue">4</span></label>
+      <input type="range" id="itemsPerRow" min="1" max="5" value="4">
+    </div>
+    <div class="setting">
+      <label for="hideShorts">Hide Shorts</label>
+      <input type="checkbox" id="hideShorts" checked>
+    </div>
+    <div class="setting">
+      <label for="hideNews">Hide News</label>
+      <input type="checkbox" id="hideNews" checked>
+    </div>
+    <div class="setting">
+      <label for="hidePlayables">Hide Playables</label>
+      <input type="checkbox" id="hidePlayables" checked>
+    </div>
+    <div class="setting">
+        <label for="highlightUploadDate">Highlight Upload Date</label>
+        <input type="checkbox" id="highlightUploadDate" checked>
+    </div>
+    <div class="setting">
+        <label for="highlightViewCounts">Highlight View Counts</label>
+        <input type="checkbox" id="highlightViewCounts" checked>
+    </div>
+    <button id="refreshButton" disabled>Refresh</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
