@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Better YouTube",
+  "name": "Better YT",
   "version": "1.0",
   "description": "Enhances the YouTube experience.",
   "permissions": ["storage", "activeTab", "scripting"],

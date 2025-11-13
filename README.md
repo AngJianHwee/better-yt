@@ -1,4 +1,4 @@
-# Better YouTube
+# Better YT
 > Built with: HTML | CSS | JavaScript (Manifest V3)
 
 A lightweight and powerful browser extension to declutter and enhance your YouTube experience. 
@@ -22,13 +22,13 @@ A lightweight and powerful browser extension to declutter and enhance your YouTu
 
 ## 📖 How to Use
 
-1. Click the Better YouTube icon in your browser's toolbar to open the settings popup.
+1. Click the Better YT icon in your browser's toolbar to open the settings popup.
 2. Adjust the sliders and checkboxes to your preference.
 3. Click the "Refresh" button to apply your new settings to the current YouTube page.
 
 ## 🗺️ Roadmap
 
-We have big plans for Better YouTube! Here's what's next:
+We have big plans for Better YT! Here's what's next:
 
 - [ ] Publish on the Chrome Web Store for one-click installation.
 - [ ] Introduce customizable themes and color schemes.

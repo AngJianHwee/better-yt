@@ -13,10 +13,10 @@ function applyChanges() {
   // =============================
   // 🔒 PREVENT FLASH: Inject CSS to hide unwanted content *before* it renders visibly
   // =============================
-  let style = document.getElementById("better-youtube-style");
+  let style = document.getElementById("better-yt-style");
   if (!style) {
     style = document.createElement("style");
-    style.id = "better-youtube-style";
+    style.id = "better-yt-style";
     document.head.appendChild(style);
   }
 
